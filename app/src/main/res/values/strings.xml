@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VaxTrack</string>
+    <string name="app_description">Suivi de Vaccination Porte-à-Porte</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">Tableau de bord</string>
+    <string name="nav_menages">Ménages</string>
+    <string name="nav_carte">Carte</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">Campagne de Vaccination</string>
+    <string name="total_doses">Doses administrées</string>
+    <string name="total_menages">Ménages visités</string>
+    <string name="zones_couvertes">Zones couvertes</string>
+    <string name="en_cours">En cours</string>
+    <string name="aujourd_hui">Aujourd\'hui</string>
+
+    <!-- Formulaire -->
+    <string name="nouveau_menage">Nouveau Ménage</string>
+    <string name="modifier_menage">Modifier le Ménage</string>
+    <string name="chef_menage">Nom du chef de ménage</string>
+    <string name="contact">Contact (téléphone)</string>
+    <string name="nombre_personnes">Nombre de personnes présentes</string>
+    <string name="doses_administrees">Doses administrées</string>
+    <string name="adresse">Adresse / Point de repère</string>
+    <string name="statut">Statut de la zone</string>
+    <string name="photo_facade">Photo de la façade</string>
+    <string name="prendre_photo">Prendre une photo</string>
+    <string name="position_gps">Position GPS</string>
+    <string name="capturer_position">Capturer la position</string>
+
+    <!-- Statuts -->
+    <string name="statut_en_cours">En cours</string>
+    <string name="statut_couverte">Couverte</string>
+    <string name="statut_entierement_vaccinee">Entièrement Vaccinée</string>
+
+    <!-- Actions -->
+    <string name="enregistrer">Enregistrer</string>
+    <string name="annuler">Annuler</string>
+    <string name="modifier">Modifier</string>
+    <string name="supprimer">Supprimer</string>
+    <string name="confirmer">Confirmer</string>
+
+    <!-- Permissions -->
+    <string name="permission_localisation">Permission de localisation requise</string>
+    <string name="permission_camera">Permission caméra requise</string>
+    <string name="permission_requise_message">Cette fonctionnalité nécessite des permissions. Veuillez les accorder dans les paramètres.</string>
+    <string name="ouvrir_parametres">Ouvrir les paramètres</string>
+
+    <!-- Messages -->
+    <string name="chargement">Chargement…</string>
+    <string name="aucun_menage">Aucun ménage enregistré</string>
+    <string name="erreur_chargement">Erreur lors du chargement</string>
+    <string name="enregistrement_reussi">Ménage enregistré avec succès</string>
+    <string name="modification_reussie">Ménage modifié avec succès</string>
+    <string name="suppression_reussie">Fiche supprimée avec succès</string>
+    <string name="confirmer_suppression">Êtes-vous sûr de vouloir supprimer cette fiche ?</string>
+    <string name="gps_capture">GPS capturé avec succès</string>
+    <string name="gps_erreur">Impossible de capturer la position GPS</string>
+
+    <!-- Champs requis -->
+    <string name="champ_requis">Ce champ est obligatoire</string>
+    <string name="valeur_invalide">Valeur invalide</string>
+</resources>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Palette Santé Publique - Material Design 3 -->
+    <color name="md_theme_primary">#0277BD</color>
+    <color name="md_theme_onPrimary">#FFFFFF</color>
+    <color name="md_theme_primaryContainer">#C9E6FF</color>
+    <color name="md_theme_onPrimaryContainer">#001E30</color>
+
+    <color name="md_theme_secondary">#00838F</color>
+    <color name="md_theme_onSecondary">#FFFFFF</color>
+    <color name="md_theme_secondaryContainer">#97F0FF</color>
+    <color name="md_theme_onSecondaryContainer">#001F24</color>
+
+    <color name="md_theme_tertiary">#2E7D32</color>
+    <color name="md_theme_onTertiary">#FFFFFF</color>
+    <color name="md_theme_tertiaryContainer">#B8F5B1</color>
+    <color name="md_theme_onTertiaryContainer">#002105</color>
+
+    <color name="md_theme_error">#BA1A1A</color>
+    <color name="md_theme_onError">#FFFFFF</color>
+    <color name="md_theme_errorContainer">#FFDAD6</color>
+    <color name="md_theme_onErrorContainer">#410002</color>
+
+    <color name="md_theme_background">#F8FDFF</color>
+    <color name="md_theme_onBackground">#001F25</color>
+    <color name="md_theme_surface">#F8FDFF</color>
+    <color name="md_theme_onSurface">#001F25</color>
+    <color name="md_theme_surfaceVariant">#DCE3E9</color>
+    <color name="md_theme_onSurfaceVariant">#40484D</color>
+    <color name="md_theme_outline">#70787D</color>
+
+    <!-- Couleurs statut -->
+    <color name="status_en_cours">#FF9800</color>
+    <color name="status_couverte">#4CAF50</color>
+    <color name="status_entierement_vaccinee">#2196F3</color>
+</resources>
